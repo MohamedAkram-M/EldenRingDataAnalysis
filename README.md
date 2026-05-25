@@ -1,269 +1,197 @@
-# Elden Ring Data Analysis Project
+<div align="center">
 
-A comprehensive data analysis project exploring the balance, difficulty design, and economy of Elden Ring using the Ultimate Dataset.
-
-**Research Question:** Is Elden Ring fairly balanced, or is it unfairly punishing?
-
----
-
-## 📊 Project Overview
-
-This project analyzes Elden Ring's game design through three interconnected analytical angles to understand whether the game's difficulty is fair and whether players have the resources to progress meaningfully.
-
-### Three Core Analytical Angles
-
-#### 1. 🗡️ Build Fairness
-**Weapon Scaling vs Boss HP/Damage Reduction**
-- How do different weapon types scale with player stats (Strength, Dexterity, Intelligence, Faith)?
-- Do all scaling types (Physical, Fire, Lightning, Holy, etc.) provide competitive damage output?
-- Are boss defenses (poise, resistances) equitable across difficulty regions?
-- Can players realistically progress with diverse build types, or are certain weapons/spells mandatory?
-
-**Key Questions:**
-- What's the average DPS output across different scaling types at various player levels?
-- Which weapon categories are most versatile?
-- Are boss defenses balanced relative to available player damage output?
-
-#### 2. 🗺️ World Design & Difficulty Gradient
-**Is Progression Logical?**
-- How does difficulty evolve across regions?
-- Do boss HP, damage, and move complexity increase proportionally as you progress?
-- Are mid-game bosses a fair step up from early game?
-- Do late-game bosses feel punishing or just appropriately challenging?
-
-**Key Questions:**
-- What's the difficulty curve from Limgrave to the Mountaintops?
-- Does boss HP scale proportionally with player leveling curves?
-- Are there difficulty "cliffs" that feel unfair?
-
-#### 3. 💰 Rune Economy
-**Are Drops Enough to Keep Pace?**
-- How many runes do players earn vs how many they need to level up?
-- Do rune rewards scale appropriately with enemy/boss difficulty?
-- Is the leveling cost curve sustainable for progression?
-- Are there points where the grind feels excessive?
-
-**Key Questions:**
-- What's the average rune cost per level at different player ranges?
-- Do enemy rune drops keep pace with leveling requirements?
-- Are high-level runes (for reaching 150+) realistically farmable?
-- What's the optimal leveling path from a resource efficiency standpoint?
-
----
-
-## 📁 Dataset Structure
-
-The project includes the following CSV files from the Elden Ring Ultimate Dataset:
-
-| File | Description |
-|------|-------------|
-| `bosses.csv` | Boss stats (HP, damage, resistances, attack patterns) |
-| `weapons.csv` | Weapon specs (scaling, damage type, reach, speed) |
-| `armors.csv` | Armor stats (defense, resistances, poise) |
-| `shields.csv` | Shield specifications and properties |
-| `sorceries.csv` | Magic spells and their scaling/costs |
-| `incantations.csv` | Faith spells and their scaling/costs |
-| `ashes.csv` | Ash of War specifications |
-| `spirits.csv` | Summoned spirit stats and scaling |
-| `talismans.csv` | Talisman effects and bonuses |
-| `items.csv` | Consumables, crafting materials, and misc items |
-| `ammos.csv` | Arrows, bolts, and ranged ammunition |
-| `creatures.csv` | Enemy/NPC stats and classifications |
-| `npcs.csv` | NPC data and questlines |
-| `locations.csv` | Map locations and regional data |
-| `classes.csv` | Starting class stats and equipment |
-
----
-
-## 🎯 Key Research Questions
-
-### Build Fairness Analysis
-- [ ] Which weapon scaling type provides the best DPS ceiling?
-- [ ] How viable are non-standard builds (pure Intelligence, pure Faith, etc.)?
-- [ ] Do boss resistances bias toward specific damage types?
-- [ ] What's the AR (Attack Rating) distribution across weapon types?
-
-### World Design Analysis
-- [ ] How do boss stats correlate with player level recommendations?
-- [ ] Is there a consistent difficulty gradient across regions?
-- [ ] Which bosses are statistical outliers (too easy/hard)?
-- [ ] How does poise scaling affect fight difficulty across the game?
-
-### Rune Economy Analysis
-- [ ] What's the optimal leveling path to reach key stat thresholds?
-- [ ] Do late-game areas provide proportional rune rewards?
-- [ ] What's the theoretical minimum playtime to reach max level?
-- [ ] Are there rune drop cliffs where progression becomes tedious?
-
----
-
-## 🔧 Getting Started
-
-### Prerequisites
-- Python 3.8+
-- pandas
-- numpy
-- matplotlib
-- seaborn
-- scipy
-
-### Installation
-
-```bash
-# Clone the repository
-git clone <repository-url>
-cd EldenRingDataAnalysis
-
-# Create virtual environment (optional but recommended)
-python -m venv venv
-venv\Scripts\activate  # Windows
-
-# Install dependencies
-pip install -r requirements.txt
+```
+███████╗██╗      ██████╗  ███████╗███╗   ██╗    ██████╗ ██╗ ███╗   ██╗ ██████╗ 
+██╔════╝██║     ██╔══██╗ ██╔════╝████╗  ██║    ██╔══██╗ ██║ ████╗  ██║██╔════╝ 
+█████╗  ██║     ██║  ██║ █████╗  ██╔██╗ ██║    ██████╔╝ ██║ ██╔██╗ ██║██║  ███╗
+██╔══╝  ██║     ██║  ██║ ██╔══╝  ██║╚██╗██║    ██╔══██╗ ██║ ██║╚██╗██║██║   ██║
+███████╗███████╗╚██████╔╝ ███████╗██║ ╚████║    ██║  ██║██║ ██║ ╚████║╚██████╔╝
+╚══════╝╚══════╝ ╚═════╝  ╚══════╝╚═╝  ╚═══╝    ╚═╝  ╚═╝╚═╝ ╚═╝  ╚═══╝ ╚═════╝ 
 ```
 
-### Running Analysis
+# ⚔️ Elden Ring — Data Analysis Project
 
-```bash
-# Generate all analyses
-python main.py
-
-# Generate specific analysis
-python analysis/build_fairness.py
-python analysis/world_design.py
-python analysis/rune_economy.py
-```
+### *A data-driven answer to gaming's greatest debate*
 
 ---
 
-## 📊 Project Structure
+[![Python](https://img.shields.io/badge/Python-3.13-gold?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![SQL Server](https://img.shields.io/badge/SQL_Server-2022-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
+[![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com)
+[![Status](https://img.shields.io/badge/Status-In_Progress-orange?style=for-the-badge)]()
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)]()
+
+</div>
+
+---
+
+## 🗡️ The Central Question
+
+> **Does Elden Ring need an easy mode — or do players just need to git gud?**
+
+This is one of the most debated questions in modern gaming. Game journalists, developers, and players have argued both sides for years — but always based on intuition and personal experience.
+
+**This project answers it with data.**
+
+By analyzing weapon scaling, boss health pools, rune economy, and world difficulty distribution, this project builds the analytical case that a game design team at FromSoftware or Bandai Namco would actually use to make that decision.
+
+---
+
+## 🎯 Analytical Angles
+
+This project is structured around **three analytical angles**, each contributing a different piece of the answer:
+
+### ⚔️ Angle 1 — Build Fairness
+> *Is there a viable weapon scaling path that keeps players competitive with boss HP as the game progresses?*
+
+A player who invests correctly in stats should see their damage output keep pace with boss health. If certain weapon categories are systematically underpowered, the game punishes build diversity — not player skill.
+
+### 🗺️ Angle 2 — World Design & Difficulty Gradient
+> *Is difficulty distributed in a way that naturally guides players, or are there punishing spikes with no warning?*
+
+Elden Ring's open world is its greatest freedom and potentially its greatest design flaw. A player who wanders into Caelid at level 20 isn't bad — they were sent to a level 60 area with no signposting. This angle maps difficulty across regions to visualize where those spikes are.
+
+### 💰 Angle 3 — Rune Economy
+> *Are boss rune drops sufficient for players to level up adequately before the next difficulty spike?*
+
+If the rune economy forces grinding between major bosses, the game's difficulty is not a design choice — it's a progression bottleneck.
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Tool | Purpose |
+|:---:|:---:|:---|
+| 🐍 | **Python + pandas** | Data cleaning, feature engineering, EDA |
+| 🗄️ | **SQL Server** | Analytical queries, aggregations, cross-table analysis |
+| 📊 | **Power BI** | Interactive dashboard, storytelling layer |
+| 📓 | **Jupyter Notebooks** | Exploratory analysis, documented thinking |
+
+---
+
+## 📁 Project Structure
 
 ```
 EldenRingDataAnalysis/
-├── README.md
-├── requirements.txt
-├── elden-ring-data/
-│   ├── ammos.csv
-│   ├── armors.csv
-│   ├── ashes.csv
+│
+├── 📂 elden-ring-data/              ← Raw CSVs — never modified
+│   ├── weapons.csv
 │   ├── bosses.csv
-│   ├── classes.csv
-│   ├── creatures.csv
+│   ├── armors.csv
 │   ├── incantations.csv
-│   ├── items.csv
-│   ├── locations.csv
-│   ├── npcs.csv
-│   ├── shields.csv
 │   ├── sorceries.csv
-│   ├── spirits.csv
-│   ├── talismans.csv
-│   └── weapons.csv
-├── analysis/
-│   ├── build_fairness.py
-│   ├── world_design.py
-│   ├── rune_economy.py
-│   └── utils.py
-├── notebooks/
-│   ├── eda.ipynb
-│   ├── build_analysis.ipynb
-│   ├── difficulty_analysis.ipynb
-│   └── economy_analysis.ipynb
-└── output/
-    ├── visualizations/
-    └── reports/
+│   └── ...
+│
+├── 📂 data/
+│   └── clean/                       ← Cleaned outputs from Python
+│       ├── bosses_clean.csv
+│       ├── weapons_clean.csv
+│       └── ...
+│
+├── 📂 notebooks/
+│   ├── 01_exploration.ipynb         ← Initial data inspection
+│   ├── 02_cleaning.ipynb            ← Full cleaning pipeline
+│   └── 03_eda.ipynb                 ← Exploratory analysis & insights
+│
+├── 📂 sql/
+│   └── queries.sql                  ← All analytical SQL queries
+│
+├── 📂 powerbi/
+│   └── elden_ring.pbix              ← Final dashboard
+│
+└── 📄 README.md
 ```
 
 ---
 
-## 🔍 Analytical Methodology
+## 🧹 Data Cleaning — Key Decisions
 
-### Build Fairness
-1. **Scaling Calculations:** Use player stats (Str, Dex, Int, Faith) to calculate expected damage
-2. **DPS Comparison:** Compare sustained damage output across weapon types
-3. **Boss Resistance Analysis:** Calculate effective player damage after accounting for boss defenses
-4. **Viability Assessment:** Determine if diverse builds can defeat endgame content
+The dataset was sourced from [Kaggle — Elden Ring Ultimate Dataset](https://www.kaggle.com/datasets/robikscube/elden-ring-ultimate-dataset), scraped from community wikis. It came with significant quality issues that required deliberate cleaning decisions.
 
-### World Design
-1. **Regional Difficulty Index:** Aggregate boss HP, damage, and complexity per region
-2. **Scaling Validation:** Check if progression aligns with recommended player levels
-3. **Outlier Detection:** Identify unusually difficult or easy encounters
-4. **Curve Fitting:** Model difficulty progression across the campaign
+### Bosses CSV — Problems Found
 
-### Rune Economy
-1. **Cost Analysis:** Calculate cumulative rune cost from level 1 to level cap
-2. **Drop Rate Analysis:** Aggregate rune rewards from enemies and bosses
-3. **Efficiency Metrics:** Identify runes/hour for different farming strategies
-4. **Sustainability Check:** Determine if normal play provides sufficient progression speed
+| Problem | Example | Decision |
+|:---|:---|:---|
+| `???` values in `healthPoints` | 30 out of 106 rows | Manually verified from Elden Ring wiki |
+| Garbage text in HP column | `"6000 Runes, Meat Peddler's Bell Bearing"` | Regex extraction + flag unparseable |
+| `≈` prefix on approximate values | `≈26,651` | Strip prefix, treat as best estimate |
+| Comma-formatted numbers | `"25,376"` | Strip commas, cast to integer |
+| Multi-phase boss duplicates | Hoarah Loux / Godfrey | Merged into single record, summed HP |
+| Inconsistent location formatting | `"Ringleader's Evergoal, Liurnia of the Lakes"` | Split on `,`, keep location only |
+| Rykard HP recorded as `1,000,000` | Wiki error | Corrected to `38,000` from source |
 
----
+### Assumptions Documented
 
-## 📈 Expected Insights
+> ⚠️ **Scaling Multiplier Approximation:**
+> Weapon scaling ranks (E/D/C/B/A/S) were mapped to approximate multipliers for numerical analysis. These are community-verified estimates, not exact in-engine values, as actual AR bonus varies per weapon. This is acknowledged as an approximation throughout the analysis.
 
-This analysis will reveal:
-- **Whether all builds are viable** or if certain stat distributions are mandatory
-- **If difficulty truly progresses logically** or if there are unfair difficulty spikes
-- **Whether the grind is reasonable** or if late-game progression requires excessive farming
-- **Design patterns** that make Elden Ring either fair or frustrating
-
----
-
-## 📚 Data Source
-
-**Elden Ring Ultimate Dataset**
-- Comprehensive game data covering all weapons, spells, bosses, and mechanics
-- Includes scaling formulas, damage calculations, and boss specifications
-- Community-verified and regularly updated
+| Rank | Approx. Multiplier |
+|:---:|:---:|
+| E | 0.10 |
+| D | 0.25 |
+| C | 0.50 |
+| B | 0.75 |
+| A | 1.00 |
+| S | 1.25 |
 
 ---
 
-## 🎮 Scope & Limitations
+## 📊 Dashboard Overview
 
-- **Base Game Focus:** Analysis covers base game content (DLC may be added later)
-- **PvE Only:** Focus on single-player PvE balance (PvP balance is secondary)
-- **Static Analysis:** Based on game data, not active playtesting (but informed by community feedback)
-- **Build Assumptions:** Analysis assumes competent player execution and standard equipment setups
+The Power BI dashboard tells the story across **3 report pages:**
 
----
-
-## 🚀 Future Work
-
-- [ ] Integrate DLC content and boss data
-- [ ] Interactive dashboard for build comparison
-- [ ] Multiplayer/coop balance analysis
-- [ ] Patch history impact analysis (how balance changed over time)
-- [ ] Community data integration (playstyle statistics)
-- [ ] Real-world playtest data validation
-
----
-
-## 📝 Contributing
-
-Contributions are welcome! Areas for collaboration:
-- Adding new analytical angles
-- Improving data visualization
-- Cross-referencing with community statistics
-- Identifying edge cases and outliers
+```
+┌─────────────────────────────────────────────────────────┐
+│  PAGE 1 — Build Fairness                                │
+│  Weapon damage × scaling vs Boss HP by category        │
+│  → Can a well-built character keep up?                  │
+├─────────────────────────────────────────────────────────┤
+│  PAGE 2 — World Difficulty Gradient                     │
+│  Boss HP and damage distribution by region              │
+│  → Where are the difficulty spikes?                     │
+├─────────────────────────────────────────────────────────┤
+│  PAGE 3 — Rune Economy                                  │
+│  Boss rune drops vs level-up cost curve                 │
+│  → Does the game force grinding?                        │
+└─────────────────────────────────────────────────────────┘
+```
 
 ---
 
-## 📄 License
+## 🚧 Project Status
 
-[Specify your license here - MIT, GPL, etc.]
-
----
-
-## 👨‍💻 Author
-
-Created as a comprehensive data analysis project exploring Elden Ring's game design philosophy and balance.
-
----
-
-## 🔗 Resources
-
-- [Elden Ring Wiki](https://eldenring.wiki.fextralife.com/)
-- [Build Planners & Calculators](https://mugenmonkey.com/eldenring)
-- Community Discord & Reddit discussions
+- [x] Dataset sourced and loaded
+- [x] Bosses CSV — cleaned and validated
+- [ ] Weapons CSV — scaling normalization in progress
+- [ ] Armors CSV — damage negation parsing
+- [ ] Incantations & Sorceries — cost/damage analysis
+- [ ] SQL Server schema designed and loaded
+- [ ] Analytical queries written
+- [ ] Power BI dashboard built
+- [ ] README finalized
 
 ---
 
-**Last Updated:** May 2026
+## 💡 Key Insights *(Updated as analysis progresses)*
+
+> *This section will be filled as findings emerge from the data.*
+
+---
+
+## 👤 About
+
+**Mohamed Akram**
+Data Analyst | Cairo University — Computers & AI (IS Dept.)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mohamed-akram-71a3b831b/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ma6858349@gmail.com)
+
+---
+
+<div align="center">
+
+*"The only maiden that never tarnished was the one who never played."*
+
+**⚔️ May the data guide thee ⚔️**
+
+</div>
